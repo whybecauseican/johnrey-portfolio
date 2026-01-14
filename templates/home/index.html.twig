@@ -1,0 +1,77 @@
+{% extends "base.html.twig" %}
+
+{% block title %}John Rey - AI Developer Portfolio{% endblock %}
+
+{% block body %}
+<div class="hero">
+    <div class="container">
+        <h1>Hi, I'm John Rey 👋</h1>
+        <p>AI Developer | Full-Stack Engineer | Cloud Architecture Specialist</p>
+        <div style="margin-top: 2rem;">
+            <a href="{{ path('app_home_projects') }}" class="btn">View My Projects</a>
+            <a href="{{ path('app_home_contact') }}" class="btn" style="background: rgba(255,255,255,0.2); color: white; margin-left: 1rem;">Contact Me</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="content">
+        <h2>Welcome to My Portfolio</h2>
+        <p>I'm an AI Developer with expertise in building intelligent applications, cloud infrastructure, and full-stack solutions. With a passion for leveraging AI and modern technologies, I create scalable applications that solve real-world problems.</p>
+    </div>
+
+    <div class="project-grid" style="margin-bottom: 3rem;">
+        <div class="project-card">
+            <div class="project-icon">🤖</div>
+            <h3>AI & Machine Learning</h3>
+            <p>Building intelligent chatbots and AI-powered applications using Python and modern ML frameworks</p>
+        </div>
+        <div class="project-card">
+            <div class="project-icon">☁️</div>
+            <h3>Cloud & DevOps</h3>
+            <p>AWS expertise with focus on scalable infrastructure, EC2 deployment, and cloud architecture</p>
+        </div>
+        <div class="project-card">
+            <div class="project-icon">💻</div>
+            <h3>Full-Stack Development</h3>
+            <p>Building complete web applications with JavaScript, Python, Flask, and modern frameworks</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>Featured Skills</h2>
+        <div class="skills-section">
+            <div class="skill-category">
+                <h3>Languages</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                    <li>PHP</li>
+                    <li>Java</li>
+                    <li>Solidity</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>AI & ML</h3>
+                <ul>
+                    <li>NLP</li>
+                    <li>Chatbots</li>
+                    <li>AI Integration</li>
+                    <li>LLMs</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Technologies</h3>
+                <ul>
+                    <li>AWS</li>
+                    <li>Flask</li>
+                    <li>React</li>
+                    <li>Docker</li>
+                    <li>WebSocket</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
